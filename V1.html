@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insurance Claim Submission - Version 1</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            width: 450px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 15px;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        textarea {
+            resize: vertical;
+            height: 80px;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 20px;
+            padding: 12px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        .version {
+            text-align: center;
+            margin-top: 10px;
+            color: gray;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Submit Insurance Claim</h2>
+
+    <form>
+        <label for="claimId">Claim ID</label>
+        <input type="text" id="claimId" placeholder="Enter Claim ID">
+
+        <label for="policyNumber">Policy Number</label>
+        <input type="text" id="policyNumber" placeholder="Enter Policy Number">
+
+        <label for="claimType">Claim Type</label>
+        <select id="claimType">
+            <option>Health Insurance</option>
+            <option>Vehicle Insurance</option>
+            <option>Life Insurance</option>
+            <option>Property Insurance</option>
+        </select>
+
+        <label for="claimAmount">Claim Amount</label>
+        <input type="number" id="claimAmount" placeholder="Enter Amount">
+
+        <label for="description">Claim Description</label>
+        <textarea id="description" placeholder="Enter claim details"></textarea>
+
+        <button type="submit">Submit Claim</button>
+    </form>
+
+    <div class="version">Version 1.0</div>
+</div>
+
+</body>
+</html>
